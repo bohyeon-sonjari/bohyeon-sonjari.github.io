@@ -3,6 +3,7 @@ layout: default
 title: "Got a 35B model running on 6GB"
 ---
 Previous: [We blamed the model for weeks. Our harness was silently breaking its own KV cache.](/)
+Next: [60+ compactions into one Claude Code session, the summary had kept 0 of 12 older decisions](compaction)
 
 # I was about to give up on running a sub-agent on 6GB. Then I got a 35B model running on it.
 
